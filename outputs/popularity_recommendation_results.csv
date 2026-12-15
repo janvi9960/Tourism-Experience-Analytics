@@ -1,0 +1,31 @@
+AttractionId,AttractionCityId,AttractionTypeId,Attraction,AttractionAddress,AttractionType,CityId,CityName,VisitCount,AverageRating,PopularityScore
+841,1,92,Waterbom Bali,"Jl. Kartika Plaza, Kuta 80361 Indonesia",Water Parks,1,Douala,6429,4.646601337688598,4.566224521328174
+640,1,63,Sacred Monkey Forest Sanctuary,"Jl. Monkey Forest, Ubud 80571 Indonesia",Nature & Wildlife Areas,1,Douala,13198,4.267085922109411,4.254316667358018
+888,2,61,Bromo Tengger Semeru National Park,"Asrikaton - Pakis, Malang 65100 Indonesia",National Parks,2,South Region,381,4.611548556430447,4.232663619092827
+481,1,13,Nusa Dua Beach,"Semenanjung Nusa Dua, Nusa Dua 80517 Indonesia",Beaches,1,Douala,2104,4.275665399239544,4.215932959641535
+824,1,76,Uluwatu Temple,"Jl. Raya Uluwatu Southern part of Bali, Pecatu 80361 Indonesia",Religious Sites,1,Douala,3359,4.219410538850848,4.190461300270278
+1278,3,45,Ullen Sentalu Museum,"Jl. Boyong Taman Wisata, 55581 Indonesia",History Museums,3,N'Djamena,978,4.2566462167689165,4.174938169991215
+737,1,76,Tanah Lot Temple,"Kecamatan Kediri, Kabupaten Tabanan, Beraban 82121 Indonesia",Religious Sites,1,Douala,3352,4.19480906921241,4.1719609934718465
+748,1,72,Tegalalang Rice Terrace,"Jalan Raya Ceking, Tegalalang 80517 Indonesia",Points of Interest & Landmarks,1,Douala,5815,4.157523645743766,4.148799737892721
+1133,3,19,Jomblang Cave,"Jetis Wetan, Pacarejo, Semanu 55581 Indonesia",Caverns & Caves,3,N'Djamena,135,4.503703703703704,4.146548268522935
+947,2,91,Mount Semeru Volcano,Malang Lumajang,Volcanos,2,South Region,83,4.698795180722891,4.144564368208771
+1220,3,10,Ramayana Ballet at Prambanan,Sleman,Ballets,3,N'Djamena,377,4.180371352785146,4.122800658383286
+928,2,82,Khayangan Reflexology & Massage,Malang,Spas,2,South Region,28,4.571428571428571,4.114811694538273
+920,2,64,Jodipan Colorful Village,"Gang 1 Jodipan, Kesatrian, Kec. Blimbing, Malang 65126 Indonesia",Neighborhoods,2,South Region,44,4.318181818181818,4.111505087236815
+1238,3,2,Sewu Temple,Yogyakarta,Ancient Ruins,3,N'Djamena,377,4.1246684350132625,4.108738786145439
+975,2,63,Sempu Island,"Sumber Manjing Wetan, Malang 65111 Indonesia",Nature & Wildlife Areas,2,South Region,53,4.2075471698113205,4.108081497545408
+913,2,13,Goa Cina Beach,"Dusun Trowotratih, Desa Sitiarjo Kecamatan Sumbermanjing Wetan, Malang 65111 Indonesia",Beaches,2,South Region,54,4.092592592592593,4.102862699273411
+949,2,84,Museum Malang Tempo Doeloe,"Jl. Gajahmada no. 2, Malang 65119 Indonesia",Speciality Museums,2,South Region,31,4.032258064516129,4.101438472398118
+877,2,13,Balekambang Beach,Malang District,Beaches,2,South Region,36,4.027777777777778,4.10099835406942
+897,2,93,Coban Rondo Waterfall,Malang District,Waterfalls,2,South Region,55,3.963636363636364,4.096799132004097
+1171,3,91,Merapi Volcano,Yogyakarta,Volcanos,3,N'Djamena,2235,4.079194630872483,4.0872442869337
+1225,3,2,Ratu Boko Temple,Yogyakarta,Ancient Ruins,3,N'Djamena,204,3.9362745098039214,4.077545064548318
+1137,3,61,Kalibiru National Park,Kulon Progo,National Parks,3,N'Djamena,130,3.8461538461538463,4.076532817096918
+937,2,72,Malang City Square,"Jl. Merdeka Utara, Malang 65119 Indonesia",Points of Interest & Landmarks,2,South Region,64,3.578125,4.074881822458149
+1280,3,72,Water Castle (Tamansari),"Jl. Taman, 55133 Indonesia",Points of Interest & Landmarks,3,N'Djamena,373,3.8150134048257374,4.0311471083856585
+650,1,13,Sanur Beach,Sanur,Beaches,1,Douala,3044,3.97634691195795,4.0104294066026345
+1166,3,34,Malioboro Road,Yogyakarta,Flea & Street Markets,3,N'Djamena,1324,3.869335347432024,3.97639342043501
+749,1,93,Tegenungan Waterfall,"Jl. Raya Tegenungan, Kemenuh, Ubud 80581 Indonesia",Waterfalls,1,Douala,2190,3.895433789954338,3.9656395182765545
+673,1,13,Seminyak Beach,Seminyak,Beaches,1,Douala,2914,3.800617707618394,3.8844756111625642
+1297,3,44,Yogyakarta Palace,Yogyakarta,Historic Sites,3,N'Djamena,798,3.5388471177944862,3.8680476928696192
+369,1,13,Kuta Beach - Bali,Kuta,Beaches,1,Douala,2765,3.4151898734177215,3.6131268365099194
